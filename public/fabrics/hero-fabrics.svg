@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1050" width="1600" height="1050" role="img">
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9f4ed"/>
+      <stop offset="1" stop-color="#e7dccd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1050" fill="url(#hero-bg)"/>
+  <g transform="translate(30 70) scale(0.92)"><defs>
+    <linearGradient id="hero0-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf6f0"/>
+      <stop offset="0.55" stop-color="#f1e9df"/>
+      <stop offset="1" stop-color="#e4d8c9"/>
+    </linearGradient>
+    <linearGradient id="hero0-base" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#63c9a2"/>
+      <stop offset="0.42" stop-color="#126950"/>
+      <stop offset="1" stop-color="#073c2b"/>
+    </linearGradient>
+    <linearGradient id="hero0-fold-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#bdebd7" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#bdebd7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#bdebd7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hero0-fold-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#073c2b" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#073c2b" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#073c2b" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hero0-vignette" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2a2118" stop-opacity="0.16"/>
+    </radialGradient>
+    <filter id="hero0-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="hero0-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    </filter>
+    <clipPath id="hero0-clip"><path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z"/></clipPath>
+    
+  </defs>
+  <rect width="900" height="1100" fill="url(#hero0-bg)"/>
+  <ellipse cx="470" cy="960" rx="360" ry="90" fill="#3b2b1c" opacity="0.16" filter="url(#hero0-soft)"/>
+  <g clip-path="url(#hero0-clip)">
+    <rect width="900" height="1100" fill="url(#hero0-base)"/>
+    <path d="M250 50 C210 220 330 380 270 560 C220 720 330 880 290 1040 L410 1040 C370 880 470 720 400 560 C470 380 350 220 400 50 Z" fill="url(#hero0-fold-light)" opacity="0.75"/>
+      <path d="M470 50 C430 230 540 390 480 570 C430 740 540 890 500 1040 L600 1040 C570 890 650 740 590 570 C650 390 550 230 590 50 Z" fill="url(#hero0-fold-dark)" opacity="0.6"/>
+      <path d="M650 60 C620 240 720 390 670 560 C630 730 720 880 690 1020 L760 1010 C730 860 800 730 760 560 C810 390 710 240 740 70 Z" fill="url(#hero0-fold-light)" opacity="0.75"/>
+    
+    <g opacity="0.5" filter="url(#hero0-soft)">
+      <path d="M170 40 C260 300 180 560 300 820 C360 950 340 1010 330 1060 L430 1060 C400 900 470 700 390 520 C330 360 400 180 350 40 Z" fill="#bdebd7" opacity="0.45"/>
+      <path d="M560 40 C520 260 620 420 560 620 C510 800 590 930 560 1040 L640 1040 C620 900 690 780 640 600 C700 400 600 240 650 40 Z" fill="#ffffff" opacity="0.32"/>
+    </g>
+    <rect width="900" height="1100" filter="url(#hero0-grain)" opacity="0.32"/>
+    <rect width="900" height="1100" fill="url(#hero0-vignette)"/>
+  </g>
+  <path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2"/></g>
+  <g transform="translate(425 70) scale(0.92)"><defs>
+    <linearGradient id="hero1-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf6f0"/>
+      <stop offset="0.55" stop-color="#f1e9df"/>
+      <stop offset="1" stop-color="#e4d8c9"/>
+    </linearGradient>
+    <linearGradient id="hero1-base" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#f9edd4"/>
+      <stop offset="0.42" stop-color="#d7c197"/>
+      <stop offset="1" stop-color="#a68b5e"/>
+    </linearGradient>
+    <linearGradient id="hero1-fold-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff8e8" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#fff8e8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff8e8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hero1-fold-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a68b5e" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a68b5e" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#a68b5e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hero1-vignette" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2a2118" stop-opacity="0.16"/>
+    </radialGradient>
+    <filter id="hero1-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="hero1-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    </filter>
+    <clipPath id="hero1-clip"><path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z"/></clipPath>
+    
+  </defs>
+  <rect width="900" height="1100" fill="url(#hero1-bg)"/>
+  <ellipse cx="470" cy="960" rx="360" ry="90" fill="#3b2b1c" opacity="0.16" filter="url(#hero1-soft)"/>
+  <g clip-path="url(#hero1-clip)">
+    <rect width="900" height="1100" fill="url(#hero1-base)"/>
+    <path d="M250 50 C210 220 330 380 270 560 C220 720 330 880 290 1040 L410 1040 C370 880 470 720 400 560 C470 380 350 220 400 50 Z" fill="url(#hero1-fold-light)" opacity="0.75"/>
+      <path d="M470 50 C430 230 540 390 480 570 C430 740 540 890 500 1040 L600 1040 C570 890 650 740 590 570 C650 390 550 230 590 50 Z" fill="url(#hero1-fold-dark)" opacity="0.6"/>
+      <path d="M650 60 C620 240 720 390 670 560 C630 730 720 880 690 1020 L760 1010 C730 860 800 730 760 560 C810 390 710 240 740 70 Z" fill="url(#hero1-fold-light)" opacity="0.75"/>
+    
+    <g opacity="0.58" filter="url(#hero1-soft)">
+      <path d="M170 40 C260 300 180 560 300 820 C360 950 340 1010 330 1060 L430 1060 C400 900 470 700 390 520 C330 360 400 180 350 40 Z" fill="#fff8e8" opacity="0.45"/>
+      <path d="M560 40 C520 260 620 420 560 620 C510 800 590 930 560 1040 L640 1040 C620 900 690 780 640 600 C700 400 600 240 650 40 Z" fill="#ffffff" opacity="0.32"/>
+    </g>
+    <rect width="900" height="1100" filter="url(#hero1-grain)" opacity="0.32"/>
+    <rect width="900" height="1100" fill="url(#hero1-vignette)"/>
+  </g>
+  <path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2"/></g>
+  <g transform="translate(820 70) scale(0.92)"><defs>
+    <linearGradient id="hero2-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf6f0"/>
+      <stop offset="0.55" stop-color="#f1e9df"/>
+      <stop offset="1" stop-color="#e4d8c9"/>
+    </linearGradient>
+    <linearGradient id="hero2-base" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#bd526c"/>
+      <stop offset="0.42" stop-color="#701831"/>
+      <stop offset="1" stop-color="#3c091b"/>
+    </linearGradient>
+    <linearGradient id="hero2-fold-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#edb3c0" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#edb3c0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#edb3c0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hero2-fold-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3c091b" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3c091b" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#3c091b" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hero2-vignette" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2a2118" stop-opacity="0.16"/>
+    </radialGradient>
+    <filter id="hero2-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="hero2-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    </filter>
+    <clipPath id="hero2-clip"><path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z"/></clipPath>
+    
+  </defs>
+  <rect width="900" height="1100" fill="url(#hero2-bg)"/>
+  <ellipse cx="470" cy="960" rx="360" ry="90" fill="#3b2b1c" opacity="0.16" filter="url(#hero2-soft)"/>
+  <g clip-path="url(#hero2-clip)">
+    <rect width="900" height="1100" fill="url(#hero2-base)"/>
+    <path d="M250 50 C210 220 330 380 270 560 C220 720 330 880 290 1040 L410 1040 C370 880 470 720 400 560 C470 380 350 220 400 50 Z" fill="url(#hero2-fold-light)" opacity="0.75"/>
+      <path d="M470 50 C430 230 540 390 480 570 C430 740 540 890 500 1040 L600 1040 C570 890 650 740 590 570 C650 390 550 230 590 50 Z" fill="url(#hero2-fold-dark)" opacity="0.6"/>
+      <path d="M650 60 C620 240 720 390 670 560 C630 730 720 880 690 1020 L760 1010 C730 860 800 730 760 560 C810 390 710 240 740 70 Z" fill="url(#hero2-fold-light)" opacity="0.75"/>
+    
+    <g opacity="0.62" filter="url(#hero2-soft)">
+      <path d="M170 40 C260 300 180 560 300 820 C360 950 340 1010 330 1060 L430 1060 C400 900 470 700 390 520 C330 360 400 180 350 40 Z" fill="#edb3c0" opacity="0.45"/>
+      <path d="M560 40 C520 260 620 420 560 620 C510 800 590 930 560 1040 L640 1040 C620 900 690 780 640 600 C700 400 600 240 650 40 Z" fill="#ffffff" opacity="0.32"/>
+    </g>
+    <rect width="900" height="1100" filter="url(#hero2-grain)" opacity="0.32"/>
+    <rect width="900" height="1100" fill="url(#hero2-vignette)"/>
+  </g>
+  <path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2"/></g>
+  <g transform="translate(1215 70) scale(0.92)"><defs>
+    <linearGradient id="hero3-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf6f0"/>
+      <stop offset="0.55" stop-color="#f1e9df"/>
+      <stop offset="1" stop-color="#e4d8c9"/>
+    </linearGradient>
+    <linearGradient id="hero3-base" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#f9dfda"/>
+      <stop offset="0.42" stop-color="#e4b2ad"/>
+      <stop offset="1" stop-color="#b77c78"/>
+    </linearGradient>
+    <linearGradient id="hero3-fold-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff2ef" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#fff2ef" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff2ef" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hero3-fold-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b77c78" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#b77c78" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#b77c78" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hero3-vignette" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2a2118" stop-opacity="0.16"/>
+    </radialGradient>
+    <filter id="hero3-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="hero3-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    </filter>
+    <clipPath id="hero3-clip"><path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z"/></clipPath>
+    
+  </defs>
+  <rect width="900" height="1100" fill="url(#hero3-bg)"/>
+  <ellipse cx="470" cy="960" rx="360" ry="90" fill="#3b2b1c" opacity="0.16" filter="url(#hero3-soft)"/>
+  <g clip-path="url(#hero3-clip)">
+    <rect width="900" height="1100" fill="url(#hero3-base)"/>
+    <path d="M250 50 C210 220 330 380 270 560 C220 720 330 880 290 1040 L410 1040 C370 880 470 720 400 560 C470 380 350 220 400 50 Z" fill="url(#hero3-fold-light)" opacity="0.75"/>
+      <path d="M470 50 C430 230 540 390 480 570 C430 740 540 890 500 1040 L600 1040 C570 890 650 740 590 570 C650 390 550 230 590 50 Z" fill="url(#hero3-fold-dark)" opacity="0.6"/>
+      <path d="M650 60 C620 240 720 390 670 560 C630 730 720 880 690 1020 L760 1010 C730 860 800 730 760 560 C810 390 710 240 740 70 Z" fill="url(#hero3-fold-light)" opacity="0.75"/>
+    
+    <g opacity="0.38" filter="url(#hero3-soft)">
+      <path d="M170 40 C260 300 180 560 300 820 C360 950 340 1010 330 1060 L430 1060 C400 900 470 700 390 520 C330 360 400 180 350 40 Z" fill="#fff2ef" opacity="0.45"/>
+      <path d="M560 40 C520 260 620 420 560 620 C510 800 590 930 560 1040 L640 1040 C620 900 690 780 640 600 C700 400 600 240 650 40 Z" fill="#ffffff" opacity="0.32"/>
+    </g>
+    <rect width="900" height="1100" filter="url(#hero3-grain)" opacity="0.32"/>
+    <rect width="900" height="1100" fill="url(#hero3-vignette)"/>
+  </g>
+  <path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2"/></g>
+</svg>

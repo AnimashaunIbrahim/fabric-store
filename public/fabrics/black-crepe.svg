@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img">
+  <defs>
+    <linearGradient id="sw-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf6f0"/>
+      <stop offset="0.55" stop-color="#f1e9df"/>
+      <stop offset="1" stop-color="#e4d8c9"/>
+    </linearGradient>
+    <linearGradient id="sw-base" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#57575e"/>
+      <stop offset="0.42" stop-color="#202024"/>
+      <stop offset="1" stop-color="#08080a"/>
+    </linearGradient>
+    <linearGradient id="sw-fold-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a2a2a9" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#a2a2a9" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a2a2a9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sw-fold-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#08080a" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#08080a" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#08080a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sw-vignette" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2a2118" stop-opacity="0.16"/>
+    </radialGradient>
+    <filter id="sw-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="sw-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    </filter>
+    <clipPath id="sw-clip"><path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z"/></clipPath>
+    
+  </defs>
+  <rect width="900" height="1100" fill="url(#sw-bg)"/>
+  <ellipse cx="470" cy="960" rx="360" ry="90" fill="#3b2b1c" opacity="0.16" filter="url(#sw-soft)"/>
+  <g clip-path="url(#sw-clip)">
+    <rect width="900" height="1100" fill="url(#sw-base)"/>
+    <path d="M250 50 C210 220 330 380 270 560 C220 720 330 880 290 1040 L410 1040 C370 880 470 720 400 560 C470 380 350 220 400 50 Z" fill="url(#sw-fold-light)" opacity="0.75"/>
+      <path d="M470 50 C430 230 540 390 480 570 C430 740 540 890 500 1040 L600 1040 C570 890 650 740 590 570 C650 390 550 230 590 50 Z" fill="url(#sw-fold-dark)" opacity="0.6"/>
+      <path d="M650 60 C620 240 720 390 670 560 C630 730 720 880 690 1020 L760 1010 C730 860 800 730 760 560 C810 390 710 240 740 70 Z" fill="url(#sw-fold-light)" opacity="0.75"/>
+    <g opacity="0.16" filter="url(#sw-soft)"><path d="M300 40 C260 300 360 520 300 780 C270 900 320 990 300 1060 L390 1060 C360 900 430 780 380 580 C440 360 340 200 380 40 Z" fill="#a2a2a9"/></g>
+    <rect width="900" height="1100" filter="url(#sw-grain)" opacity="0.32"/>
+    <rect width="900" height="1100" fill="url(#sw-vignette)"/>
+  </g>
+  <path d="M118 72 C232 42 330 92 452 66 C574 40 690 88 792 128 C748 236 822 330 776 448 C730 566 806 682 756 806 C706 924 574 1004 424 1022 C274 1040 146 984 104 884 C158 766 92 650 142 528 C192 406 96 286 150 180 C166 142 140 96 118 72 Z" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2"/>
+</svg>

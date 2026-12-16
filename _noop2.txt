@@ -1,0 +1,3 @@
+﻿  .footer-meta {
+    text-align: left;
+  }

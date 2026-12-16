@@ -1,0 +1,140 @@
+﻿export const categories = [
+  { id: "cat-chiffon", name: "Chiffon", slug: "chiffon" },
+  { id: "cat-crepe", name: "Crepe", slug: "crepe" },
+  { id: "cat-linen", name: "Linen", slug: "linen" },
+  { id: "cat-lace", name: "Lace", slug: "lace" },
+  { id: "cat-denim", name: "Denim", slug: "denim" },
+  { id: "cat-silk", name: "Silk", slug: "silk" },
+  { id: "cat-satin", name: "Satin", slug: "satin" },
+];
+
+export const products = [
+  {
+    id: "p-emerald-chiffon",
+    categoryId: "cat-chiffon",
+    name: "Emerald Chiffon",
+    slug: "emerald-chiffon",
+    description: "Light, airy raw chiffon with a soft drape. Perfect for flowing dresses, scarves, and occasion wear.",
+    composition: "100% Polyester",
+    widthCm: 150,
+  },
+  {
+    id: "p-blush-chiffon",
+    categoryId: "cat-chiffon",
+    name: "Blush Chiffon",
+    slug: "blush-chiffon",
+    description: "Sheer blush raw chiffon with a delicate feel. Ideal for layering, blouses, and bridal accents.",
+    composition: "100% Polyester",
+    widthCm: 150,
+  },
+  {
+    id: "p-royal-crepe",
+    categoryId: "cat-crepe",
+    name: "Royal Blue Crepe",
+    slug: "royal-blue-crepe",
+    description: "Smooth raw crepe with a refined matte finish. Holds shape beautifully for tailored outfits.",
+    composition: "95% Polyester, 5% Spandex",
+    widthCm: 150,
+  },
+  {
+    id: "p-ivory-linen",
+    categoryId: "cat-linen",
+    name: "Ivory Linen",
+    slug: "ivory-linen",
+    description: "Breathable raw linen with a natural texture. A warm-weather staple for shirts, dresses, and sets.",
+    composition: "100% Linen",
+    widthCm: 140,
+  },
+  {
+    id: "p-gold-lace",
+    categoryId: "cat-lace",
+    name: "Gold Corded Lace",
+    slug: "gold-corded-lace",
+    description: "Elegant raw corded lace with intricate detailing. Made for statement pieces and celebrations.",
+    composition: "Cotton blend with corded embroidery",
+    widthCm: 130,
+  },
+  {
+    id: "p-indigo-denim",
+    categoryId: "cat-denim",
+    name: "Indigo Denim",
+    slug: "indigo-denim",
+    description: "Durable mid-weight raw denim with a classic indigo wash. Great for skirts, jackets, and trousers.",
+    composition: "98% Cotton, 2% Elastane",
+    widthCm: 150,
+  },
+  {
+    id: "p-champagne-silk",
+    categoryId: "cat-silk",
+    name: "Champagne Silk",
+    slug: "champagne-silk",
+    description: "Lustrous raw silk with a smooth, luxurious hand. Drapes beautifully for evening wear.",
+    composition: "100% Silk",
+    widthCm: 140,
+  },
+  {
+    id: "p-wine-satin",
+    categoryId: "cat-satin",
+    name: "Wine Satin",
+    slug: "wine-satin",
+    description: "Rich raw satin with a glossy finish and fluid drape. Perfect for gowns and special occasions.",
+    composition: "100% Polyester Satin",
+    widthCm: 150,
+  },
+  {
+    id: "p-sage-linen",
+    categoryId: "cat-linen",
+    name: "Sage Linen",
+    slug: "sage-linen",
+    description: "Soft sage raw linen with a relaxed, earthy look. Ideal for easy-fit dresses and two-piece sets.",
+    composition: "100% Linen",
+    widthCm: 140,
+  },
+  {
+    id: "p-black-crepe",
+    categoryId: "cat-crepe",
+    name: "Classic Black Crepe",
+    slug: "classic-black-crepe",
+    description: "A wardrobe essential. Structured raw crepe with a clean fall for dresses, skirts, and trousers.",
+    composition: "100% Polyester",
+    widthCm: 150,
+  },
+];
+
+export const variants = [
+  { id: "v-emerald-chiffon", productId: "p-emerald-chiffon", color: "Emerald", sku: "CHF-EMR-01", pricePerYardKobo: 400000, stockYards: 45 },
+  { id: "v-blush-chiffon", productId: "p-blush-chiffon", color: "Blush", sku: "CHF-BLS-01", pricePerYardKobo: 400000, stockYards: 30 },
+  { id: "v-royal-crepe", productId: "p-royal-crepe", color: "Royal Blue", sku: "CRP-RBL-01", pricePerYardKobo: 450000, stockYards: 60 },
+  { id: "v-ivory-linen", productId: "p-ivory-linen", color: "Ivory", sku: "LIN-IVR-01", pricePerYardKobo: 550000, stockYards: 25 },
+  { id: "v-gold-lace", productId: "p-gold-lace", color: "Gold", sku: "LAC-GLD-01", pricePerYardKobo: 850000, stockYards: 18 },
+  { id: "v-indigo-denim", productId: "p-indigo-denim", color: "Indigo", sku: "DNM-IND-01", pricePerYardKobo: 500000, stockYards: 40 },
+  { id: "v-champagne-silk", productId: "p-champagne-silk", color: "Champagne", sku: "SLK-CHP-01", pricePerYardKobo: 1200000, stockYards: 12 },
+  { id: "v-wine-satin", productId: "p-wine-satin", color: "Wine", sku: "STN-WNE-01", pricePerYardKobo: 650000, stockYards: 35 },
+  { id: "v-sage-linen", productId: "p-sage-linen", color: "Sage", sku: "LIN-SGE-01", pricePerYardKobo: 550000, stockYards: 22 },
+  { id: "v-black-crepe", productId: "p-black-crepe", color: "Black", sku: "CRP-BLK-01", pricePerYardKobo: 450000, stockYards: 70 },
+];
+
+export const bundles = [
+  { id: "b-emerald-chiffon-5", variantId: "v-emerald-chiffon", yards: 5, priceKobo: 1900000, stockCount: 6 },
+  { id: "b-royal-crepe-5", variantId: "v-royal-crepe", yards: 5, priceKobo: 2150000, stockCount: 8 },
+  { id: "b-gold-lace-5", variantId: "v-gold-lace", yards: 5, priceKobo: 4000000, stockCount: 3 },
+  { id: "b-indigo-denim-5", variantId: "v-indigo-denim", yards: 5, priceKobo: 2400000, stockCount: 5 },
+  { id: "b-wine-satin-5", variantId: "v-wine-satin", yards: 5, priceKobo: 3100000, stockCount: 4 },
+  { id: "b-black-crepe-5", variantId: "v-black-crepe", yards: 5, priceKobo: 2150000, stockCount: 10 },
+];
+
+export const heroImage = "/fabrics/hero-fabrics.svg";
+
+export const images = [
+  { id: "img-emerald-chiffon", variantId: "v-emerald-chiffon", url: "/fabrics/emerald-chiffon.svg", altText: "Emerald green chiffon cascading in soft, airy folds", position: 0 },
+  { id: "img-blush-chiffon", variantId: "v-blush-chiffon", url: "/fabrics/blush-chiffon.svg", altText: "Blush pink chiffon with delicate translucent folds", position: 0 },
+  { id: "img-royal-crepe", variantId: "v-royal-crepe", url: "/fabrics/royal-crepe.svg", altText: "Royal blue crepe falling in smooth, structured folds", position: 0 },
+  { id: "img-ivory-linen", variantId: "v-ivory-linen", url: "/fabrics/ivory-linen.svg", altText: "Ivory linen with a rich, natural woven texture", position: 0 },
+  { id: "img-gold-lace", variantId: "v-gold-lace", url: "/fabrics/gold-lace.svg", altText: "Gold corded lace with intricate embroidered detailing", position: 0 },
+  { id: "img-indigo-denim", variantId: "v-indigo-denim", url: "/fabrics/indigo-denim.svg", altText: "Indigo denim with a deep twill weave and soft folds", position: 0 },
+  { id: "img-champagne-silk", variantId: "v-champagne-silk", url: "/fabrics/champagne-silk.svg", altText: "Champagne silk flowing with a luminous liquid sheen", position: 0 },
+  { id: "img-wine-satin", variantId: "v-wine-satin", url: "/fabrics/wine-satin.svg", altText: "Wine satin draped in glossy, fluid folds", position: 0 },
+  { id: "img-sage-linen", variantId: "v-sage-linen", url: "/fabrics/sage-linen.svg", altText: "Sage linen with a relaxed, earthy woven texture", position: 0 },
+  { id: "img-black-crepe", variantId: "v-black-crepe", url: "/fabrics/black-crepe.svg", altText: "Black crepe with elegant matte architectural folds", position: 0 },
+];
+

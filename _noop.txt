@@ -1,0 +1,10 @@
+﻿/* Make header feel more premium */
+.site-header {
+  background: rgba(252, 250, 247, 0.94);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
